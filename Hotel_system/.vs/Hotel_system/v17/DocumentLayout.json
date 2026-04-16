@@ -1,0 +1,487 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\room_repo\\repo_room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:room_repo\\repo_room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\models\\roomvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:models\\roomvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\views\\room\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:views\\room\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\models\\servicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:models\\servicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\views\\room\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:views\\room\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\views\\room\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:views\\room\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\user_repo\\repo_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:user_repo\\repo_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\bookrecord_repo\\repo_bookingrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:bookrecord_repo\\repo_bookingrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\servicetye_repo\\repo_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:servicetye_repo\\repo_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\room_repo\\irooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:room_repo\\irooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\bookrecord_repo\\ibookrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:bookrecord_repo\\ibookrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\servicetye_repo\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:servicetye_repo\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\models\\servicetypevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:models\\servicetypevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\user_repo\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:user_repo\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\models\\bookingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:models\\bookingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\models\\bookingrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:models\\bookingrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\hotel_system\\hotel_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{01C6A4AE-30B1-475B-B193-C3D937F4EB7B}|Hotel_system.csproj|solutionrelative:hotel_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Migrations\\20260414092944_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260414092944_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Migrations\\20260414092221_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260414092221_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 245,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Views\\Room\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Room\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Views\\Room\\Create.cshtml",
+              "RelativeToolTip": "Views\\Room\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T12:54:48.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoomVm.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\RoomVm.cs",
+              "RelativeDocumentMoniker": "Models\\RoomVm.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\RoomVm.cs",
+              "RelativeToolTip": "Models\\RoomVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:34:59.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "repo_Room.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Room_repo\\repo_Room.cs",
+              "RelativeDocumentMoniker": "Room_repo\\repo_Room.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Room_repo\\repo_Room.cs",
+              "RelativeToolTip": "Room_repo\\repo_Room.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwCQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:54:58.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "Models\\Room.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\Room.cs",
+              "RelativeToolTip": "Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:20:38.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RoomController.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "Controllers\\RoomController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwEAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:52:15.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServiceType.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\ServiceType.cs",
+              "RelativeDocumentMoniker": "Models\\ServiceType.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\ServiceType.cs",
+              "RelativeToolTip": "Models\\ServiceType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:25:00.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvwgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:14:35.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Views\\Room\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Room\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Views\\Room\\Details.cshtml",
+              "RelativeToolTip": "Views\\Room\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T12:54:13.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Views\\Room\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Room\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Views\\Room\\Index.cshtml",
+              "RelativeToolTip": "Views\\Room\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T12:53:28.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "repo_user.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\User_repo\\repo_user.cs",
+              "RelativeDocumentMoniker": "User_repo\\repo_user.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\User_repo\\repo_user.cs",
+              "RelativeToolTip": "User_repo\\repo_user.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:48:30.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "repo_bookingrecord.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Bookrecord_repo\\repo_bookingrecord.cs",
+              "RelativeDocumentMoniker": "Bookrecord_repo\\repo_bookingrecord.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Bookrecord_repo\\repo_bookingrecord.cs",
+              "RelativeToolTip": "Bookrecord_repo\\repo_bookingrecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:24:52.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T07:44:00.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA7wDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:28:47.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "repo_service.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\ServiceTye_repo\\repo_service.cs",
+              "RelativeDocumentMoniker": "ServiceTye_repo\\repo_service.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\ServiceTye_repo\\repo_service.cs",
+              "RelativeToolTip": "ServiceTye_repo\\repo_service.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:17:54.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Appdbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\Appdbcontext.cs",
+              "RelativeDocumentMoniker": "Models\\Appdbcontext.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\Appdbcontext.cs",
+              "RelativeToolTip": "Models\\Appdbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:38:48.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Views\\User\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Views\\User\\Delete.cshtml",
+              "RelativeToolTip": "Views\\User\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T12:35:24.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:43:58.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IRooms.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Room_repo\\IRooms.cs",
+              "RelativeDocumentMoniker": "Room_repo\\IRooms.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Room_repo\\IRooms.cs",
+              "RelativeToolTip": "Room_repo\\IRooms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:51:31.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ibookrecord.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Bookrecord_repo\\Ibookrecord.cs",
+              "RelativeDocumentMoniker": "Bookrecord_repo\\Ibookrecord.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Bookrecord_repo\\Ibookrecord.cs",
+              "RelativeToolTip": "Bookrecord_repo\\Ibookrecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:22:11.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Iservice.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\ServiceTye_repo\\Iservice.cs",
+              "RelativeDocumentMoniker": "ServiceTye_repo\\Iservice.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\ServiceTye_repo\\Iservice.cs",
+              "RelativeToolTip": "ServiceTye_repo\\Iservice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:12:54.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "serviceTypeVM.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\serviceTypeVM.cs",
+              "RelativeDocumentMoniker": "Models\\serviceTypeVM.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\serviceTypeVM.cs",
+              "RelativeToolTip": "Models\\serviceTypeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:36:07.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Iuser.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\User_repo\\Iuser.cs",
+              "RelativeDocumentMoniker": "User_repo\\Iuser.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\User_repo\\Iuser.cs",
+              "RelativeToolTip": "User_repo\\Iuser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:46:19.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Hotel_system",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Hotel_system.csproj",
+              "RelativeDocumentMoniker": "Hotel_system.csproj",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Hotel_system.csproj",
+              "RelativeToolTip": "Hotel_system.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-14T09:32:32.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BookingVM.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\BookingVM.cs",
+              "RelativeDocumentMoniker": "Models\\BookingVM.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\BookingVM.cs",
+              "RelativeToolTip": "Models\\BookingVM.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:37:12.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Bookingrecord.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\Bookingrecord.cs",
+              "RelativeDocumentMoniker": "Models\\Bookingrecord.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Models\\Bookingrecord.cs",
+              "RelativeToolTip": "Models\\Bookingrecord.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:28:28.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260414092944_init.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Migrations\\20260414092944_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260414092944_init.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Migrations\\20260414092944_init.cs",
+              "RelativeToolTip": "Migrations\\20260414092944_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:29:44.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260414092221_init.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Migrations\\20260414092221_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260414092221_init.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Hotel_system\\Migrations\\20260414092221_init.cs",
+              "RelativeToolTip": "Migrations\\20260414092221_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:22:21.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
